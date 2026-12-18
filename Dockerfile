@@ -27,9 +27,11 @@ RUN set -ex && \
       graphicsmagick \
       imagemagick \
       jhead \
-      libapache2-mod-php \
+      libapache2-mod-php${PHP_VER} \
       mysql-client \
+      php${PHP_VER}-cli \
       php${PHP_VER}-gd \
+      php${PHP_VER}-intl \
       php${PHP_VER}-mbstring \
       php${PHP_VER}-mysql \
       php${PHP_VER}-redis \
